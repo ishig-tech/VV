@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VortexVision — Technology in Sports</title>
+  <meta name="description" content="AI-powered smart wearable for posture correction and rehabilitation." />
+  <meta name="theme-color" content="#050508" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">◇</span>
+        <span class="logo-text">VortexVision</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">Product</a>
+        <a href="#how">How It Works</a>
+        <a href="#features">Features</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#app">App</a>
+        <a href="#impact">Impact</a>
+        <a href="#future">Vision</a>
+        <a href="#team">Team</a>
+      </nav>
+      <a href="#about" class="btn btn--sm btn--outline header-cta">Learn More</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#about">Product</a>
+      <a href="#how">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#app">App</a>
+      <a href="#impact">Impact</a>
+      <a href="#future">Vision</a>
+      <a href="#team">Team</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Student Innovation · Technology in Sports</p>
+          <h1 class="hero-title">
+            <span class="hero-title__main">VortexVision</span>
+          </h1>
+          <p class="hero-subtitle">AI-Powered Smart Wearable for Posture Correction and Rehabilitation</p>
+          <p class="hero-tagline">Enhancing performance. Preventing injury. Revolutionizing recovery.</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn--primary">Learn More</a>
+            <a href="#how" class="btn btn--ghost">See how it works</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>Focus</dt>
+              <dd>Posture &amp; rehab</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>IMU · EMG · AI</dd>
+            </div>
+            <div>
+              <dt>Form</dt>
+              <dd>Smart compression vest</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-visual reveal reveal--delay" aria-hidden="true">
+          <div class="orbital">
+            <div class="orbital-ring orbital-ring--1"></div>
+            <div class="orbital-ring orbital-ring--2"></div>
+            <div class="orbital-core">
+              <span class="orbital-icon">◎</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>About the Product</h2>
+          <p class="section-lead">A wearable that understands how you move—and helps you move better.</p>
+        </header>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>What is VortexVision?</h3>
+            <p>
+              VortexVision is a <strong>smart compression vest</strong> that combines embedded sensors (IMU and EMG),
+              on-device and cloud-ready <strong>AI analysis</strong>, and <strong>real-time feedback</strong> to improve posture
+              and support rehabilitation workflows.
+            </p>
+            <p>
+              Whether you are training at elite intensity or spending long hours at a desk, the system continuously
+              interprets biomechanical signals and nudges you toward healthier alignment—before discomfort becomes injury.
+            </p>
+          </div>
+          <div class="about-card about-card--accent reveal reveal--delay">
+            <h3>Who it is for</h3>
+            <ul class="about-list">
+              <li><span class="dot"></span> Athletes seeking performance edge and load management</li>
+              <li><span class="dot"></span> Individuals with sedentary routines and screen-heavy work</li>
+              <li><span class="dot"></span> Anyone in active recovery needing guided posture cues</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--how" id="how">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>How It Works</h2>
+          <p class="section-lead">From movement to insight—in milliseconds.</p>
+        </header>
+        <ol class="flow reveal">
+          <li class="flow-step">
+            <span class="flow-num">01</span>
+            <span class="flow-label">Body Movement</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">→</li>
+          <li class="flow-step">
+            <span class="flow-num">02</span>
+            <span class="flow-label">Sensors Collect Data</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">→</li>
+          <li class="flow-step">
+            <span class="flow-num">03</span>
+            <span class="flow-label">AI Analyzes Posture</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">→</li>
+          <li class="flow-step">
+            <span class="flow-num">04</span>
+            <span class="flow-label">Real-Time Feedback</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true">→</li>
+          <li class="flow-step flow-step--wide">
+            <span class="flow-num">05</span>
+            <span class="flow-label">Improved Performance &amp; Recovery</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--features" id="features">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Features</h2>
+          <p class="section-lead">Hardware, intelligence, and software—unified in one platform.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">◉</div>
+            <h3>Real-Time Posture Monitoring</h3>
+            <p>Continuous capture of orientation and muscle activation patterns for a live picture of alignment.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">◇</div>
+            <h3>AI-Powered Feedback</h3>
+            <p>Models classify risky postures and deliver contextual guidance tuned to your activity context.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>Injury Prevention</h3>
+            <p>Early-warning cues reduce cumulative strain before it escalates into overuse or compensation issues.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">↻</div>
+            <h3>Rehabilitation Support</h3>
+            <p>Structured sessions, progress markers, and adherence tracking for guided recovery pathways.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">▦</div>
+            <h3>Smart Textile Integration</h3>
+            <p>Sensors and routing are woven into the garment for a seamless, low-profile wearable experience.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">⌘</div>
+            <h3>Mobile App Connectivity</h3>
+            <p>Pair with the companion app for scores, alerts, trends, and personalized coaching at a glance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--prototype" id="prototype">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Prototype Design</h2>
+          <p class="section-lead">Engineered to disappear on the body while staying present in the data.</p>
+        </header>
+        <div class="prototype-layout">
+          <div class="prototype-diagram reveal" aria-label="Vest diagram illustration">
+            <div class="vest">
+              <div class="vest-fabric"></div>
+              <div class="vest-sensor vest-sensor--1"></div>
+              <div class="vest-sensor vest-sensor--2"></div>
+              <div class="vest-sensor vest-sensor--3"></div>
+              <div class="vest-side-unit">
+                <span class="vest-side-label">Control / Battery</span>
+              </div>
+              <div class="vest-channel vest-channel--1"></div>
+              <div class="vest-channel vest-channel--2"></div>
+              <div class="vest-frame"></div>
+            </div>
+          </div>
+          <div class="prototype-copy reveal reveal--delay">
+            <ul class="proto-list">
+              <li>
+                <strong>Embedded sensors within fabric</strong> — IMU and EMG nodes map movement and muscle load without bulky modules.
+              </li>
+              <li>
+                <strong>Slim side control / battery unit</strong> — Power and connectivity consolidated in a discreet edge housing.
+              </li>
+              <li>
+                <strong>Internal actuation channels</strong> — Targeted cues for posture correction when the model flags sustained misalignment.
+              </li>
+              <li>
+                <strong>Flexible support frame</strong> — Light structural elements maintain garment shape and sensor placement during motion.
+              </li>
+            </ul>
+            <p class="proto-note">
+              The design prioritizes a <strong>lightweight, breathable, non-intrusive</strong> fit—comfortable enough for all-day wear
+              and rigorous training blocks alike.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--app" id="app">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>App Interface</h2>
+          <p class="section-lead">Your posture, quantified and actionable.</p>
+        </header>
+        <div class="app-showcase reveal">
+          <div class="phone-mockup">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <header class="app-header">
+                <span class="app-title">VortexVision</span>
+                <span class="app-badge">Live</span>
+              </header>
+              <div class="app-score-block">
+                <p class="app-score-label">Posture score</p>
+                <p class="app-score-value"><span class="app-score-num" data-target="87">0</span><span class="app-score-pct">%</span></p>
+                <div class="app-score-bar"><span class="app-score-fill"></span></div>
+              </div>
+              <div class="app-alert">
+                <span class="app-alert-icon">!</span>
+                <div>
+                  <p class="app-alert-title">Adjust posture</p>
+                  <p class="app-alert-sub">Shoulders relaxed · spine neutral</p>
+                </div>
+              </div>
+              <div class="app-chart">
+                <p class="app-chart-title">7-day progress</p>
+                <svg class="app-chart-svg" viewBox="0 0 280 100" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="rgba(0, 212, 255, 0.45)" />
+                      <stop offset="100%" stop-color="rgba(0, 212, 255, 0)" />
+                    </linearGradient>
+                  </defs>
+                  <path class="chart-area" d="M0,80 L40,70 L80,75 L120,55 L160,50 L200,35 L240,30 L280,25 L280,100 L0,100 Z" fill="url(#chartGrad)" />
+                  <polyline class="chart-line" points="0,80 40,70 80,75 120,55 160,50 200,35 240,30 280,25" fill="none" />
+                </svg>
+                <div class="app-chart-labels">
+                  <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="app-caption">
+            <p>Live scoring, actionable alerts, and longitudinal trends help users build awareness that sticks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--impact" id="impact">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Results / Impact</h2>
+          <p class="section-lead">Early user studies point to meaningful behavior change.</p>
+        </header>
+        <div class="impact-grid">
+          <div class="impact-card reveal">
+            <span class="impact-value"><span class="count" data-target="75">0</span>%</span>
+            <p class="impact-label">Improved posture awareness</p>
+          </div>
+          <div class="impact-card reveal">
+            <span class="impact-value"><span class="count" data-target="62">0</span>%</span>
+            <p class="impact-label">Measurable posture improvement</p>
+          </div>
+          <div class="impact-card reveal">
+            <span class="impact-value"><span class="count" data-target="80">0</span>%</span>
+            <p class="impact-label">Users found alerts helpful</p>
+          </div>
+        </div>
+        <p class="impact-disclaimer reveal">Sample data from pilot feedback; not clinical claims.</p>
+      </div>
+    </section>
+
+    <section class="section section--future" id="future">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Future Vision</h2>
+          <p class="section-lead">The roadmap from student prototype to real-world impact.</p>
+        </header>
+        <div class="future-timeline">
+          <div class="future-item reveal">
+            <span class="future-dot"></span>
+            <h3>AR / VR rehabilitation</h3>
+            <p>Immersive environments for guided movement therapy paired with live biometric streams from the vest.</p>
+          </div>
+          <div class="future-item reveal">
+            <span class="future-dot"></span>
+            <h3>Advanced AI personalization</h3>
+            <p>User-specific baselines, sport-specific models, and adaptive coaching that learns from long-term wear data.</p>
+          </div>
+          <div class="future-item reveal">
+            <span class="future-dot"></span>
+            <h3>Healthcare &amp; physical therapy</h3>
+            <p>Validated pathways for clinical partners, remote monitoring, and expansion into formal rehab programs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--team" id="team">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Team</h2>
+          <p class="section-lead">Team 6778 — building at the intersection of sports science and machine intelligence.</p>
+        </header>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">A</div>
+            <p class="team-name">Team Member A</p>
+            <p class="team-role">Hardware &amp; Sensors</p>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar">B</div>
+            <p class="team-name">Team Member B</p>
+            <p class="team-role">AI / ML</p>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar">C</div>
+            <p class="team-name">Team Member C</p>
+            <p class="team-role">App &amp; UX</p>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar">D</div>
+            <p class="team-name">Team Member D</p>
+            <p class="team-role">Research &amp; Testing</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">VortexVision</p>
+        <p class="footer-meta">Technology in Sports · Team <strong>6778</strong></p>
+      </div>
+      <div class="footer-contact">
+        <p>Contact</p>
+        <a href="mailto:hello@vortexvision.project">hello@vortexvision.project</a>
+        <span class="footer-placeholder">(placeholder — update with your real email)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
